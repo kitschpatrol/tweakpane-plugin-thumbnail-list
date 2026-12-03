@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.0.5-fork.3] - 2026-12-03
+
+### Documentation
+
+- Document chagent's role in maintaining the changelog and remove the special mention of AI-generated pull requests from the contribution guide.
+
+### Maintenance
+
+- Refresh development tooling with pnpm 12.26.0, chagent 0.9.0, and updates to tsdown, its CSS plugin, Sass, Vite, and Vitest.
+- Adopt Stylelint 18 through updates to `@kitschpatrol/shared-config` and `stylelint-config-standard-scss`, and use shared defaults for the changelog and chagent in ESLint, CSpell, and Knip.
+- Update the SHA-pinned GitHub Actions for CI, dependency update pull requests, releases, fork maintenance, and repository metadata sync.
+- Add `.claude/skills` to the workspace's pnpm skill directories.
+
 ## [1.0.5-fork.2] - 2026-11-11
 
 ### Added
@@ -183,3 +198,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.0.4]: https://github.com/kitschpatrol/tweakpane-plugin-thumbnail-list/compare/1.0.3...1.0.4
 [1.0.5-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-thumbnail-list/compare/1.0.4...1.0.5-fork.1
 [1.0.5-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-thumbnail-list/compare/1.0.5-fork.1...1.0.5-fork.2
+[1.0.5-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-thumbnail-list/compare/1.0.5-fork.2...1.0.5-fork.3

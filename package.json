@@ -1,6 +1,6 @@
 {
 	"name": "@kitschpatrol/tweakpane-plugin-thumbnail-list",
-	"version": "1.0.5-fork.2",
+	"version": "1.0.5-fork.3",
 	"description": "Fork of tweakpane-plugin-thumbnail-list with Tweakpane 4 compatibility and build optimizations.",
 	"keywords": [
 		"npm-package",
